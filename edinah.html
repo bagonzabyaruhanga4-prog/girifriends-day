@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="NSASIIRWE EDINAH" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Girlfriend's Day ❤️</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(-45deg,#ff4b91,#ff758c,#ff7eb3,#ffd1dc);
+      background-size:400% 400%;
+      animation:bg 12s ease infinite;
+      overflow:hidden;
+    }
+
+    @keyframes bg{
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    .card{
+      width:90%;
+      max-width:700px;
+      background:rgba(255,255,255,0.15);
+      backdrop-filter:blur(15px);
+      border-radius:25px;
+      padding:40px;
+      text-align:center;
+      color:white;
+      box-shadow:0 15px 35px rgba(0,0,0,.25);
+      animation:fadeIn 2s;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    h1{
+      font-size:3em;
+      margin-bottom:15px;
+    }
+
+    h2{
+      color:#ffe6f0;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:1.2em;
+      line-height:1.8;
+    }
+
+    .heart{
+      font-size:70px;
+      animation:beat 1s infinite;
+      margin:20px 0;
+    }
+
+    @keyframes beat{
+      0%,100%{transform:scale(1);}
+      50%{transform:scale(1.25);}
+    }
+
+    button{
+      margin-top:30px;
+      padding:15px 35px;
+      font-size:18px;
+      border:none;
+      border-radius:40px;
+      background:#fff;
+      color:#ff3f7f;
+      cursor:pointer;
+      transition:.3s;
+      font-weight:bold;
+    }
+
+    button:hover{
+      transform:scale(1.08);
+      background:#ffe4ec;
+    }
+
+    #message{
+      margin-top:25px;
+      font-size:1.3em;
+      display:none;
+      color:#fff9c4;
+      animation:fadeIn 1s;
+    }
+
+    .floating-heart{
+      position:absolute;
+      color:white;
+      animation:float 8s linear infinite;
+      opacity:.7;
+    }
+
+    @keyframes float{
+      from{
+        transform:translateY(100vh) scale(.5);
+      }
+      to{
+        transform:translateY(-120vh) scale(1.5);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Girlfriend's Day ❤️</h1>
+
+    <h2>To My Beautiful NSASIIRWE Edinah</h2>
+
+    <div class="heart">❤️</div>
+
+    <p>
+        My dearest Edinah,<br><br>
+
+        Happy Girlfriend's Day, my love! Every day with you is a blessing, and
+        every moment we share becomes one of my favorite memories.
+        Thank you for your kindness, your beautiful smile, and for making my
+        world brighter just by being in it.
+        <br><br>
+        You are my happiness, my peace, and my greatest adventure.
+        I promise to keep loving you, supporting you, and making you smile.
+        <br><br>
+        I love you today, tomorrow, and forever. ❤️
+    </p>
+
+    <button onclick="showLove()">Click for a Surprise 💖</button>
+
+    <div id="message">
+        🌹 Edinah, you are the most beautiful chapter of my life.
+        Happy Girlfriend's Day! I Love You Forever! ❤️🥰
+    </div>
+</div>
+
+<script>
+function showLove(){
+    document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+    const heart=document.createElement("div");
+    heart.classList.add("floating-heart");
+    heart.innerHTML="❤️";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(20+Math.random()*30)+"px";
+    heart.style.animationDuration=(4+Math.random()*5)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },9000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
